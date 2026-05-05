@@ -1,0 +1,75 @@
+feature_name,group,type,description
+url_length,lexical,numeric,Total number of characters in the URL
+domain_length,lexical,numeric,Length of the domain
+hostname_length,lexical,numeric,Length of the hostname
+path_length,lexical,numeric,Length of the URL path
+first_dir_length,lexical,numeric,Length of the first directory in the path
+tld_length,lexical,numeric,Length of the top-level domain
+tld_length_domain,lexical,numeric,TLD length within the domain
+url_depth,lexical,count,Number of subdirectories in the URL
+query_length,lexical,numeric,Length of the query string
+path_segments_count,lexical,count,Number of segments in the URL path
+num_digits,lexical,count,Number of digits in the URL
+num_letters,lexical,count,Number of alphabetic characters in the URL
+num_special_chars,lexical,count,Number of special characters in the URL
+num_dots,lexical,count,Number of dot characters in the URL
+num_hyphens,lexical,count,Number of hyphens in the URL
+num_at,lexical,count,Number of @ symbols in the URL
+num_percent,lexical,count,Number of percent symbols in the URL
+num_equals,lexical,count,Number of equal signs in the URL
+num_question,lexical,count,Number of question marks in the URL
+num_ampersand,lexical,count,Number of ampersands in the URL
+num_hash,lexical,count,Number of hash symbols in the URL
+num_underscore,lexical,count,Number of underscore characters in the URL
+num_special,lexical,count,Total number of special characters in the URL
+num_slash,lexical,count,Number of slashes in the URL
+num_params,lexical,count,Number of URL parameters
+entropy_url,lexical,numeric,Entropy of the entire URL
+entropy_hostname,lexical,numeric,Entropy of the hostname
+entropy_domain,lexical,numeric,Entropy of the domain
+entropy_path,lexical,numeric,Entropy of the path
+query_entropy,lexical,numeric,Entropy of the query string
+ratio_digits,lexical,numeric,Ratio of digits in the URL
+ratio_letters,lexical,numeric,Ratio of letters in the URL
+ratio_special_chars,lexical,numeric,Ratio of special characters in the URL
+uppercase_ratio,lexical,numeric,Ratio of uppercase letters in the URL
+lowercase_ratio,lexical,numeric,Ratio of lowercase letters in the URL
+is_ip_address,lexical,binary,Indicates whether the URL uses an IP address
+starts_with_ip,lexical,binary,Indicates whether the URL starts with an IP address
+is_suspicious_tld,lexical,binary,Indicates whether the URL uses a suspicious top-level domain
+uses_https,lexical,binary,Indicates whether HTTPS is used
+has_www,lexical,binary,Indicates presence of www in the URL
+unusual_double_slash,lexical,binary,Indicates abnormal double slash usage in the URL
+multiple_http,lexical,binary,Indicates multiple http occurrences in the URL
+contains_port_number,lexical,binary,Indicates presence of a port number in the URL
+path_has_encoded_chars,lexical,binary,Indicates encoded characters in the URL path
+query_has_base64,lexical,binary,Indicates base64-like patterns in the query string
+contains_login,lexical,binary,URL contains the word 'login'
+contains_secure,lexical,binary,URL contains the word 'secure'
+contains_verify,lexical,binary,URL contains the word 'verify'
+contains_account,lexical,binary,URL contains the word 'account'
+contains_update,lexical,binary,URL contains the word 'update'
+contains_bank,lexical,binary,URL contains the word 'bank'
+contains_cloud,lexical,binary,URL contains the word 'cloud'
+contains_brand,lexical,binary,URL contains brand-related keywords
+query_key_count,lexical,count,Number of query keys in the URL
+query_value_length_avg,lexical,numeric,Average length of query values
+success,dns,binary,Indicates whether the DNS query process was successful
+dns_resolves,dns,binary,Indicates whether the domain resolves successfully
+has_mx_record,dns,binary,Indicates presence of an MX record
+has_txt_record,dns,binary,Indicates presence of a TXT record
+has_ns_record,dns,binary,Indicates presence of an NS record
+ttl_value,dns,numeric,DNS time-to-live value
+ip_count,dns,count,Number of resolved IP addresses
+cname_count,dns,count,Number of CNAME records
+resolves_to_private_ip,dns,binary,Indicates whether the domain resolves to a private IP
+whois_success,whois,binary,Indicates whether the WHOIS query was successful
+domain_age_days,whois,numeric,Age of the domain in days
+expiration_days,whois,numeric,Number of days until domain expiration
+creation_year,whois,numeric,Year the domain was created
+domain_is_recent,whois,binary,Indicates whether the domain was registered recently
+domain_registered_before_2020,whois,binary,Indicates whether the domain was registered before 2020
+registrar_valid,whois,binary,Indicates whether the registrar information is valid
+name_servers_count,whois,count,Number of name servers
+is_privacy_protected,whois,binary,Indicates whether WHOIS privacy protection is enabled
+whois_missing,whois,binary,Indicates missing WHOIS data
